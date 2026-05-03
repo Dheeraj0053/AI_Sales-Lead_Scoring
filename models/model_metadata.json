@@ -1,0 +1,19 @@
+{
+  "best_model": "Random Forest",
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.6708333333333333,
+      "Precision": 0.9391891891891891,
+      "Recall": 0.6650717703349283,
+      "F1": 0.7787114845938375
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8333333333333334,
+      "Precision": 0.868995633187773,
+      "Recall": 0.9521531100478469,
+      "F1": 0.908675799086758
+    }
+  ]
+}
