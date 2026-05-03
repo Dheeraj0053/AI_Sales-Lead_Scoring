@@ -155,6 +155,10 @@ If the remote already has a commit (e.g. README from GitHub), use `git pull orig
 
 ---
 
-## License
+## Screenshots
+<img width="1920" height="1080" alt="Screenshot (205)" src="https://github.com/user-attachments/assets/6a3f365c-0c09-4163-a2bb-67434b5f11df" />
+<img width="1920" height="1080" alt="Screenshot (206)" src="https://github.com/user-attachments/assets/1db98100-1658-400e-aae5-29516c3c368b" />
+<img width="1920" height="1080" alt="Screenshot (207)" src="https://github.com/user-attachments/assets/99c2fa02-c556-4134-81a1-3dce51fbcd60" />
+<img width="1920" height="1080" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/5d7e60d2-f0cb-483c-953e-26f6e903fe56" />
 
-This project is provided as-is for learning and portfolio use. Add a `LICENSE` file if you need a formal open-source license.
+
